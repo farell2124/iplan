@@ -1,6 +1,6 @@
 import React from 'react';
 import logoKakotel from '../images/icon-kakotel.png';
-import infoKakotel from '../images/info-kakotel.png'; // Import de la nouvelle image
+import infoKakotel from '../images/info-kakotel.png';
 
 function Kakotel() {
   return (
@@ -12,7 +12,7 @@ function Kakotel() {
         <div className="container">
           <img src={logoKakotel} alt="Kakotel" className="banner-logo" />
           <h1>KAKOTEL</h1>
-          <p>Opérateur de télécommunications - "Le guichet unique de vos projets IT au Cameroun"</p>
+          <p>Opérateur de télécommunications - "Le réseau qui fait avancer votre entreprise"</p>
         </div>
       </section>
 
@@ -34,9 +34,9 @@ function Kakotel() {
                 <strong>Nos atouts :</strong>
               </p>
               <ul>
-                <li>✅ Première licence voix du programme "Cameroon Digital 2020"</li>
-                <li>✅ Partenariat technologique avec World Telecom Labs (WTL)</li>
-                <li>✅ Présence au Cameroun et aux États-Unis</li>
+                <li><i className="fas fa-check-circle"></i> Première licence voix du programme "Cameroon Digital 2020"</li>
+                <li><i className="fas fa-check-circle"></i> Partenariat technologique avec World Telecom Labs (WTL)</li>
+                <li><i className="fas fa-check-circle"></i> Présence au Cameroun et aux États-Unis</li>
               </ul>
             </div>
 
@@ -60,7 +60,7 @@ function Kakotel() {
           <h2>Nos Services</h2>
           <div className="services-grid">
             <div className="service-card">
-              <div className="service-icon">📞</div>
+              <i className="fas fa-phone-alt service-icon"></i>
               <h3>Appels locaux & internationaux</h3>
               <p>
                 Communication vocale de qualité vers le Cameroun et 
@@ -68,7 +68,7 @@ function Kakotel() {
               </p>
             </div>
             <div className="service-card">
-              <div className="service-icon">💬</div>
+              <i className="fas fa-sms service-icon"></i>
               <h3>SMS Bulk & A2P</h3>
               <p>
                 Envoi de SMS en masse pour vos campagnes marketing 
@@ -76,7 +76,7 @@ function Kakotel() {
               </p>
             </div>
             <div className="service-card">
-              <div className="service-icon">*️⃣</div>
+              <i className="fas fa-hashtag service-icon"></i>
               <h3>USSD *001#</h3>
               <p>
                 Service accessible sur tous les téléphones (smartphones 
@@ -84,7 +84,7 @@ function Kakotel() {
               </p>
             </div>
             <div className="service-card">
-              <div className="service-icon">🔒</div>
+              <i className="fas fa-lock service-icon"></i>
               <h3>VPN Entreprise</h3>
               <p>
                 Réseaux privés sécurisés pour vos organisations, 
@@ -92,7 +92,7 @@ function Kakotel() {
               </p>
             </div>
             <div className="service-card">
-              <div className="service-icon">🎯</div>
+              <i className="fas fa-bullseye service-icon"></i>
               <h3>Services à Valeur Ajoutée (SVA)</h3>
               <p>
                 Solutions innovantes pour enrichir votre expérience 
@@ -111,19 +111,19 @@ function Kakotel() {
           <h2>Contactez Kakotel</h2>
           <div className="contact-info-grid">
             <div className="contact-info-item">
-              <span>📞</span>
+              <i className="fas fa-phone-alt"></i>
               <p><strong>Téléphone :</strong> +237 233 47 28 66</p>
             </div>
             <div className="contact-info-item">
-              <span>📱</span>
+              <i className="fas fa-sms"></i>
               <p><strong>SMS / WhatsApp :</strong> 8511 / 835</p>
             </div>
             <div className="contact-info-item">
-              <span>✉️</span>
+              <i className="fas fa-envelope"></i>
               <p><strong>Email :</strong> info@kakotel.com</p>
             </div>
             <div className="contact-info-item">
-              <span>📍</span>
+              <i className="fas fa-map-marker-alt"></i>
               <p><strong>Adresse :</strong> Bonamoussadi, Rue SGBC, Douala</p>
             </div>
           </div>

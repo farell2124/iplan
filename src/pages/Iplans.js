@@ -1,10 +1,10 @@
 import React from 'react';
-import logoIplans from '../images/icon-iplans.png'
+import logoIplans from '../images/icon-iplans.png';
 
 function Iplans() {
   return (
     <div className="page-iplans">
-      {/* Bannière de page */}
+      {/* ===== BANNIÈRE ===== */}
       <section className="page-banner iplans-banner">
         <div className="container">
           <img src={logoIplans} alt="Iplans" className="banner-logo" />
@@ -13,7 +13,7 @@ function Iplans() {
         </div>
       </section>
 
-      {/* Section Présentation */}
+      {/* ===== PRÉSENTATION ===== */}
       <section className="section-presentation">
         <div className="container">
           <h2>Présentation</h2>
@@ -26,102 +26,99 @@ function Iplans() {
         </div>
       </section>
 
-      {/* Section Solutions */}
+      {/* ===== SOLUTIONS ===== */}
       <section className="section-solutions">
         <div className="container">
           <h2>Nos Solutions</h2>
           
-          {/* ERP */}
           <div className="solution-block">
-            <img src={logoIplans} alt="Iplans" className="banner-logo" />
-            <h3>Iplans ERP</h3>
+            <h3><i className="fas fa-laptop"></i> Iplans ERP</h3>
             <p>Progiciel de gestion intégré pour piloter toutes vos activités</p>
             <div className="solution-features">
-              <span>Gestion financière (Comptabilité, Trésorerie, Facturation)</span>
-              <span>RH & Paie (Gestion des employés, congés, bulletins)</span>
-              <span>Reporting & BI (Tableaux de bord temps réel, KPIs)</span>
+              <span><i className="fas fa-check"></i> Gestion financière</span>
+              <span><i className="fas fa-check"></i> RH & Paie</span>
+              <span><i className="fas fa-check"></i> Reporting & BI</span>
             </div>
           </div>
 
-          {/* Education */}
           <div className="solution-block">
-            <h3>🏫 Iplans Education</h3>
+            <h3><i className="fas fa-school"></i> Iplans Education</h3>
             <p>Plateforme digitale pour la gestion des établissements scolaires</p>
             <div className="solution-features">
-              <span>Gestion académique (Inscriptions, notes, bulletins, EDT)</span>
-              <span>Communication (Notifications parents, messagerie interne)</span>
-              <span>Portail Élève & Parent (Suivi en ligne des résultats)</span>
+              <span><i className="fas fa-check"></i> Gestion académique</span>
+              <span><i className="fas fa-check"></i> Communication parents</span>
+              <span><i className="fas fa-check"></i> Portail élève & parent</span>
             </div>
           </div>
 
-          {/* Dev Mobile & Web */}
           <div className="solution-block">
-            <h3>📱 Développement Mobile & Web</h3>
+            <h3><i className="fas fa-code"></i> Développement Mobile & Web</h3>
             <p>Conception et développement d'applications sur mesure</p>
             <div className="solution-features">
-              <span>Analyse & Conception (Étude des besoins, architecture, UX/UI)</span>
-              <span>Développement (Android, iOS, Web - React, Django)</span>
-              <span>Déploiement & Support (Production, maintenance, évolution)</span>
+              <span><i className="fas fa-check"></i> Analyse & Conception</span>
+              <span><i className="fas fa-check"></i> Android, iOS, Web</span>
+              <span><i className="fas fa-check"></i> Déploiement & Support</span>
             </div>
           </div>
 
-          {/* Cybersécurité */}
           <div className="solution-block">
-            <h3>🛡️ Cybersécurité</h3>
+            <h3><i className="fas fa-shield-alt"></i> Cybersécurité</h3>
             <p>Protection des systèmes, réseaux et données contre les cybermenaces</p>
             <div className="solution-features">
-              <span>Audit de Sécurité (Évaluation des vulnérabilités)</span>
-              <span>Protection des Données (Chiffrement, DLP, conformité RGPD)</span>
-              <span>SOC & Monitoring (Surveillance 24/7 et réponse aux incidents)</span>
+              <span><i className="fas fa-check"></i> Audit de Sécurité</span>
+              <span><i className="fas fa-check"></i> Protection des Données</span>
+              <span><i className="fas fa-check"></i> SOC & Monitoring</span>
             </div>
           </div>
 
-          {/* Équipements */}
           <div className="solution-block">
-            <h3>💻 Équipements IT</h3>
+            <h3><i className="fas fa-server"></i> Équipements IT</h3>
             <p>Fourniture et intégration d'équipements IT et réseaux</p>
             <div className="solution-features">
-              <span>Matériels informatiques (Serveurs, postes de travail, périphériques)</span>
-              <span>Équipements réseaux (Switches, routeurs, points d'accès WiFi)</span>
-              <span>Maintenance & Support (Assistance technique, contrats)</span>
+              <span><i className="fas fa-check"></i> Matériels informatiques</span>
+              <span><i className="fas fa-check"></i> Équipements réseaux</span>
+              <span><i className="fas fa-check"></i> Maintenance & Support</span>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Section IA */}
+      {/* ===== IA ===== */}
       <section className="section-ia">
         <div className="container">
-          <h2>🤖 Solutions Intelligence Artificielle</h2>
+          <h2><i className="fas fa-brain"></i> Solutions Intelligence Artificielle</h2>
           <div className="ia-grid">
-            <div className="ia-item">Chatbot IA 24/7 (n8n + Claude API + WhatsApp)</div>
-            <div className="ia-item">Email Automation (Triage, auto-réponses)</div>
-            <div className="ia-item">Content Generation (Posts, newsletters)</div>
-            <div className="ia-item">Data Extraction (OCR pour PDFs et factures)</div>
-            <div className="ia-item">AI Lead Management (Qualification automatique)</div>
-            <div className="ia-item">Automatic Reporting (Rapports enrichis par IA)</div>
-            <div className="ia-item">AI HR Assistant (Tri de CV, onboarding)</div>
-            <div className="ia-item">Business AI Agent (Banque, Santé, Agri, Immobilier)</div>
-            <div className="ia-item">AI Dashboard (Visualisation temps réel)</div>
-            <div className="ia-item">AI Corporate Training (Ateliers pratiques)</div>
+            <div className="ia-item"><i className="fas fa-robot"></i> Chatbot IA 24/7</div>
+            <div className="ia-item"><i className="fas fa-envelope"></i> Email Automation</div>
+            <div className="ia-item"><i className="fas fa-pen-fancy"></i> Content Generation</div>
+            <div className="ia-item"><i className="fas fa-file-alt"></i> Data Extraction (OCR)</div>
+            <div className="ia-item"><i className="fas fa-users"></i> AI Lead Management</div>
+            <div className="ia-item"><i className="fas fa-chart-line"></i> Automatic Reporting</div>
+            <div className="ia-item"><i className="fas fa-user-tie"></i> AI HR Assistant</div>
+            <div className="ia-item"><i className="fas fa-briefcase"></i> Business AI Agent</div>
+            <div className="ia-item"><i className="fas fa-chart-pie"></i> AI Dashboard</div>
+            <div className="ia-item"><i className="fas fa-chalkboard-teacher"></i> AI Corporate Training</div>
           </div>
         </div>
       </section>
 
-      {/* Section Formations */}
+      {/* ===== FORMATIONS ===== */}
       <section className="section-formations">
         <div className="container">
-          <h2>🎓 Formation & Cours en Ligne</h2>
+          <h2><i className="fas fa-graduation-cap"></i> Formation & Cours en Ligne</h2>
           <div className="formations-grid">
             <div className="formation-card">
+              <i className="fas fa-code"></i>
               <h3>Dev Web & Mobile</h3>
               <p>React, Node.js, Flutter, React Native</p>
             </div>
             <div className="formation-card">
+              <i className="fas fa-chart-simple"></i>
               <h3>Marketing Digital</h3>
               <p>SEO, réseaux sociaux, campagnes digitales</p>
             </div>
             <div className="formation-card">
+              <i className="fas fa-certificate"></i>
               <h3>Certifications</h3>
               <p>Programmes reconnus et diplômes officiels</p>
             </div>

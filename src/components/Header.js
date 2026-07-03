@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import logo from '../images/logo-iplans.png'; // À remplacer par votre logo
+import logoIplans from '../images/logo-iplans.png';
 
 function Header() {
   return (
@@ -9,9 +9,9 @@ function Header() {
         {/* Logo */}
         <div className="logo">
           <Link to="/">
-            <img src={logo} alt="iPLANS Groupe" className="logo-img" />
+            <img src={logoIplans} alt="iPLANS Groupe" className="logo-img" />
           </Link>
-          <span className="logo-text">iPLANS</span>
+          <span className="logo-text"></span>
         </div>
 
         {/* Menu de navigation */}
@@ -26,10 +26,10 @@ function Header() {
           </ul>
         </nav>
 
-        {/* Bouton Contact rapide */}
+        {/* Bouton Contact rapide avec icône */}
         <div className="header-contact">
           <a href="tel:+237233472866" className="phone-link">
-            📞 +237 233 47 28 66
+            <i className="fas fa-phone-alt"></i> +237 233 47 28 66
           </a>
         </div>
       </div>

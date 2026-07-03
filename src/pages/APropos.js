@@ -39,11 +39,11 @@ function APropos() {
                 <strong>Dates clés :</strong>
               </p>
               <ul className="dates-cles">
-                <li>📅 Création du Groupe iPLANS</li>
-                <li>📅 Obtention de la première licence voix du programme "Cameroon Digital 2020"</li>
-                <li>📅 Lancement de PerfectPay (Mobile Money interopérable)</li>
-                <li>📅 Création de iPLANS America (USA) et PerfectPay America Inc</li>
-                <li>📅 Participation au Salon FrancoTech 2024 à Paris</li>
+                <li><i className="fas fa-calendar-alt"></i> Création du Groupe iPLANS</li>
+                <li><i className="fas fa-calendar-alt"></i> Obtention de la première licence voix du programme "Cameroon Digital 2020"</li>
+                <li><i className="fas fa-calendar-alt"></i> Lancement de PerfectPay (Mobile Money interopérable)</li>
+                <li><i className="fas fa-calendar-alt"></i> Création de iPLANS America (USA) et PerfectPay America Inc</li>
+                <li><i className="fas fa-calendar-alt"></i> Participation au Salon FrancoTech 2024 à Paris</li>
               </ul>
             </div>
 
@@ -54,7 +54,9 @@ function APropos() {
 
               {/* Image du siège social */}
               <img src={siegeIplans} alt="Siège social iPLANS" className="siege-image" />
-              <p className="siege-caption">📍 Siège social - Bonamoussadi, Rue SGBC, Douala - Cameroun</p>
+              <p className="siege-caption">
+                <i className="fas fa-map-marker-alt"></i> Siège social - Bonamoussadi, Rue SGBC, Douala - Cameroun
+              </p>
             </div>
           </div>
         </div>
@@ -68,7 +70,9 @@ function APropos() {
           <h2>Notre Philosophie</h2>
           <div className="philosophie-content">
             <blockquote>
-              "Ensemble bâtissons un monde meilleur"
+              <i className="fas fa-quote-left"></i> 
+              Ensemble bâtissons un monde meilleur 
+              <i className="fas fa-quote-right"></i>
             </blockquote>
             <p>
               Cette devise guide chacune de nos actions. Nous croyons que la 
@@ -91,18 +95,18 @@ function APropos() {
               <div className="presence-flag">🇨🇲</div>
               <h3>Cameroun</h3>
               <p><strong>Siège social</strong></p>
-              <p>Bonamoussadi, Rue SGBC</p>
+              <p><i className="fas fa-map-marker-alt"></i> Bonamoussadi, Rue SGBC</p>
               <p>Douala</p>
-              <p>📞 +237 233 47 28 66</p>
-              <p>📱 SMS : 8511 / 835</p>
+              <p><i className="fas fa-phone-alt"></i> +237 233 47 28 66</p>
+              <p><i className="fas fa-sms"></i> SMS : 8511 / 835</p>
             </div>
             <div className="presence-card">
               <div className="presence-flag">🇺🇸</div>
               <h3>États-Unis</h3>
               <p><strong>iPLANS America</strong></p>
-              <p>Gaithersburg, Maryland 20877</p>
-              <p>📞 +1 (202) 873 6219</p>
-              <p>✉️ info@perfectpayamerica.us</p>
+              <p><i className="fas fa-map-marker-alt"></i> Gaithersburg, Maryland 20877</p>
+              <p><i className="fas fa-phone-alt"></i> +1 (202) 873 6219</p>
+              <p><i className="fas fa-envelope"></i> info@perfectpayamerica.us</p>
             </div>
           </div>
         </div>
@@ -116,7 +120,7 @@ function APropos() {
           <h2>Notre Équipe Dirigeante</h2>
           <div className="equipe-grid">
             <div className="membre-card">
-              <div className="membre-photo">👤</div>
+              <i className="fas fa-user-circle membre-photo"></i>
               <h3>Joseph Kamgue Takougang</h3>
               <p className="membre-fonction">Président Directeur Général</p>
               <p className="membre-bio">
@@ -126,7 +130,7 @@ function APropos() {
               </p>
             </div>
             <div className="membre-card">
-              <div className="membre-photo">👤</div>
+              <i className="fas fa-users membre-photo"></i>
               <h3>Équipe de Direction</h3>
               <p className="membre-fonction">Directeurs et Managers</p>
               <p className="membre-bio">

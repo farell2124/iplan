@@ -1689,3 +1689,920 @@
     height: 280px;
   }
 }
+/* ============================================
+   STYLES COMPLÉMENTAIRES POUR LES ICÔNES
+   ============================================ */
+
+/* ICÔNES DANS LES SERVICES KAKOTEL */
+.service-icon {
+  font-size: 40px;
+  color: #27ae60;
+  margin-bottom: 15px;
+  display: block;
+}
+
+/* ICÔNES DANS LES SOLUTIONS IPLANS */
+.solution-block h3 i {
+  color: #2d6cdf;
+  margin-right: 12px;
+  width: 30px;
+}
+
+.solution-features span i {
+  color: #27ae60;
+  margin-right: 8px;
+}
+
+/* ICÔNES DANS LES PROFILS PERFECTPAY */
+.profile-icon {
+  font-size: 40px;
+  color: #8e44ad;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.profile-card ul li i {
+  color: #27ae60;
+  margin-right: 8px;
+  width: 18px;
+}
+
+/* ICÔNES DANS LES SOLUTIONS PERFECTPAY */
+.solution-pp-icon {
+  font-size: 40px;
+  color: #8e44ad;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.solution-pp-card ul li i {
+  color: #27ae60;
+  margin-right: 8px;
+  width: 18px;
+}
+
+/* ICÔNES DANS LA SECTION IA */
+.ia-item i {
+  color: #2d6cdf;
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+/* ICÔNES DANS LES FORMATIONS */
+.formation-card i {
+  font-size: 40px;
+  color: #f39c12;
+  display: block;
+  margin-bottom: 15px;
+}
+
+/* ICÔNES DANS LA SECTION CONTACT KAKOTEL */
+.contact-info-item i {
+  font-size: 30px;
+  color: #27ae60;
+  display: block;
+  margin-bottom: 10px;
+}
+
+/* ICÔNES DANS PERFECTPAY HIGHLIGHTS */
+.perfectpay-highlights .highlight-item i {
+  margin-right: 10px;
+  color: #8e44ad;
+}
+
+/* ICÔNES DANS CONTACT PP AMERICA */
+.contact-pp-america i {
+  color: #8e44ad;
+  margin-right: 10px;
+  width: 25px;
+}
+
+/* ============================================
+   SECTION STATISTIQUES
+   ============================================ */
+
+.section-stats {
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #1a2a6c 0%, #2d6cdf 100%);
+  color: white;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.stats-grid .stat-number {
+  display: block;
+  font-size: 48px;
+  font-weight: 700;
+  color: #f39c12;
+}
+
+.stats-grid .stat-label {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+/* ===== SECTION À PROPOS ===== */
+.about-mission {
+  font-size: 24px;
+  color: #1a2a6c;
+  font-style: italic;
+  margin-top: 20px;
+  padding: 20px;
+  background: rgba(26, 42, 108, 0.05);
+  border-radius: 10px;
+}
+
+.about-mission .fa-quote-left,
+.about-mission .fa-quote-right {
+  color: #f39c12;
+  margin: 0 10px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  
+  .stats-grid .stat-number {
+    font-size: 32px;
+  }
+  
+  .about-mission {
+    font-size: 18px;
+  }
+}
+/* ============================================
+   STYLES POUR KAKOTEL.JS ET APROPOS.JS
+   ============================================ */
+
+/* ICÔNES DANS KAKOTEL - SERVICES */
+.service-icon {
+  font-size: 40px;
+  color: #27ae60;
+  margin-bottom: 15px;
+  display: block;
+}
+
+/* ICÔNES DANS KAKOTEL - LISTE DES ATOUTS */
+.presentation-text ul li i {
+  color: #27ae60;
+  margin-right: 10px;
+  width: 20px;
+}
+
+/* ICÔNES DANS KAKOTEL - CONTACT */
+.contact-info-item i {
+  font-size: 30px;
+  color: #27ae60;
+  display: block;
+  margin-bottom: 10px;
+}
+
+/* ICÔNES DANS APROPOS - DATES CLÉS */
+.dates-cles li i {
+  color: #f39c12;
+  margin-right: 12px;
+  width: 22px;
+}
+
+/* ICÔNES DANS APROPOS - PHILOSOPHIE */
+.philosophie-content blockquote i {
+  color: #f39c12;
+  font-size: 24px;
+  margin: 0 10px;
+}
+
+/* ICÔNES DANS APROPOS - PRÉSENCE */
+.presence-card p i {
+  color: #2d6cdf;
+  margin-right: 10px;
+  width: 20px;
+}
+
+/* ICÔNES DANS APROPOS - ÉQUIPE */
+.membre-photo {
+  font-size: 60px;
+  color: #2d6cdf;
+  display: block;
+  margin-bottom: 15px;
+}
+
+/* ICÔNES DANS APROPOS - SIÈGE CAPTION */
+.siege-caption i {
+  color: #f39c12;
+  margin-right: 8px;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width: 768px) {
+  .service-icon {
+    font-size: 30px;
+  }
+  
+  .contact-info-item i {
+    font-size: 24px;
+  }
+  
+  .membre-photo {
+    font-size: 40px;
+  }
+  
+  .philosophie-content blockquote i {
+    font-size: 18px;
+  }
+}
+/* ============================================
+   RESPONSIVE - TOUS LES ÉCRANS
+   ============================================ */
+
+/* ============================================
+   1. TABLETTES ET PETITS ÉCRANS (max-width: 1024px)
+   ============================================ */
+   @media (max-width: 1024px) {
+    .container {
+      padding: 0 15px;
+    }
+  
+    /* Header */
+    .header-container {
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+  
+    .nav-menu ul {
+      gap: 15px;
+    }
+  
+    /* Hero */
+    .hero-title {
+      font-size: 36px;
+    }
+  
+    .hero-subtitle {
+      font-size: 20px;
+    }
+  
+    /* Cartes */
+    .pillars-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  
+    /* Contact */
+    .contact-wrapper {
+      grid-template-columns: 1fr;
+      gap: 30px;
+    }
+  
+    .contact-right {
+      position: static;
+    }
+  
+    .map-iframe {
+      height: 300px;
+    }
+  
+    /* Footer */
+    .footer-container {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  /* ============================================
+     2. MOBILES (max-width: 768px) - POINT CRUCIAL
+     ============================================ */
+  @media (max-width: 768px) {
+    /* ===== CONTENEUR ===== */
+    .container {
+      padding: 0 12px;
+    }
+  
+    /* ===== HEADER ===== */
+    .header {
+      padding: 10px 0 5px 0;
+    }
+  
+    .header-container {
+      flex-direction: column;
+      gap: 10px;
+      padding: 0 10px;
+    }
+  
+    .logo {
+      width: 100%;
+      justify-content: center;
+    }
+  
+    .logo-img {
+      height: 40px;
+    }
+  
+    .logo-text {
+      font-size: 18px;
+    }
+  
+    .nav-menu {
+      width: 100%;
+    }
+  
+    .nav-menu ul {
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px 15px;
+      padding: 0;
+    }
+  
+    .nav-menu ul li a {
+      font-size: 13px;
+    }
+  
+    .header-contact {
+      width: 100%;
+      text-align: center;
+    }
+  
+    .header-contact .phone-link {
+      font-size: 14px;
+    }
+  
+    .header-slogan p {
+      font-size: 12px;
+    }
+  
+    /* ===== HERO ===== */
+    .hero {
+      padding: 50px 15px;
+      min-height: 400px;
+    }
+  
+    .hero-title {
+      font-size: 26px;
+      line-height: 1.3;
+    }
+  
+    .hero-subtitle {
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+  
+    .hero-buttons {
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 30px;
+    }
+  
+    .btn {
+      padding: 12px 30px;
+      font-size: 14px;
+      width: 100%;
+      max-width: 280px;
+      text-align: center;
+    }
+  
+    .hero-pillars {
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+  
+    .pillar-item {
+      min-width: 90px;
+      padding: 12px 15px;
+    }
+  
+    .pillar-item .pillar-logo {
+      width: 40px;
+      height: 40px;
+    }
+  
+    .pillar-item h3 {
+      font-size: 14px;
+    }
+  
+    .pillar-item p {
+      font-size: 11px;
+    }
+  
+    /* ===== STATISTIQUES ===== */
+    .section-stats {
+      padding: 40px 15px;
+    }
+  
+    .stats-grid {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+    }
+  
+    .stats-grid .stat-number {
+      font-size: 32px;
+    }
+  
+    .stats-grid .stat-label {
+      font-size: 13px;
+    }
+  
+    /* ===== SECTION À PROPOS (ACCUEIL) ===== */
+    .section-about {
+      padding: 40px 15px;
+    }
+  
+    .section-about h2 {
+      font-size: 26px;
+    }
+  
+    .section-about p {
+      font-size: 15px;
+      margin-bottom: 25px;
+    }
+  
+    .about-mission {
+      font-size: 18px;
+      padding: 15px;
+    }
+  
+    .about-stats {
+      gap: 20px;
+    }
+  
+    .stat-number {
+      font-size: 32px;
+    }
+  
+    /* ===== SECTION FILIALES (ACCUEIL) ===== */
+    .section-pillars {
+      padding: 40px 15px;
+    }
+  
+    .section-pillars h2 {
+      font-size: 26px;
+      margin-bottom: 30px;
+    }
+  
+    .pillars-grid {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+  
+    .pillar-card {
+      padding: 20px;
+    }
+  
+    .pillar-card .pillar-logo {
+      width: 70px;
+      height: 70px;
+    }
+  
+    .pillar-card h3 {
+      font-size: 20px;
+    }
+  
+    .pillar-card ul li {
+      font-size: 13px;
+    }
+  
+    .btn-card {
+      padding: 8px 20px;
+      font-size: 13px;
+    }
+  
+    /* ===== BANNIÈRES DES PAGES ===== */
+    .page-banner {
+      padding: 40px 15px;
+    }
+  
+    .page-banner h1 {
+      font-size: 28px;
+    }
+  
+    .page-banner p {
+      font-size: 15px;
+    }
+  
+    .banner-logo {
+      width: 100px;
+      height: 100px;
+      padding: 15px;
+    }
+  
+    /* ===== SECTIONS GÉNÉRIQUES ===== */
+    .section-presentation,
+    .section-philosophie,
+    .section-presence,
+    .section-equipe,
+    .section-services,
+    .section-solutions,
+    .section-ia,
+    .section-formations,
+    .section-profiles,
+    .section-solutions-pp,
+    .section-pp-america,
+    .section-contact-kakotel {
+      padding: 40px 15px;
+    }
+  
+    .section-presentation h2,
+    .section-philosophie h2,
+    .section-presence h2,
+    .section-equipe h2,
+    .section-services h2,
+    .section-solutions h2,
+    .section-ia h2,
+    .section-formations h2,
+    .section-profiles h2,
+    .section-solutions-pp h2,
+    .section-pp-america h2,
+    .section-contact-kakotel h2 {
+      font-size: 26px;
+      margin-bottom: 25px;
+    }
+  
+    .section-presentation p,
+    .section-philosophie p {
+      font-size: 15px;
+    }
+  
+    /* ===== PAGE À PROPOS ===== */
+    .histoire-grid {
+      grid-template-columns: 1fr;
+      gap: 25px;
+    }
+  
+    .histoire-text h2 {
+      font-size: 24px;
+    }
+  
+    .histoire-text p {
+      font-size: 14px;
+    }
+  
+    .dates-cles li {
+      font-size: 13px;
+      padding: 6px 0;
+    }
+  
+    .about-logo {
+      width: 200px;
+      height: 200px;
+    }
+  
+    .siege-image {
+      max-width: 100%;
+    }
+  
+    .siege-caption {
+      font-size: 12px;
+    }
+  
+    .philosophie-content blockquote {
+      font-size: 20px;
+      padding: 15px 20px;
+    }
+  
+    .presence-grid {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+  
+    .equipe-grid {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+  
+    .membre-card {
+      padding: 20px;
+    }
+  
+    .membre-photo {
+      font-size: 40px;
+    }
+  
+    /* ===== PAGE KAKOTEL ===== */
+    .presentation-grid {
+      grid-template-columns: 1fr;
+      gap: 25px;
+    }
+  
+    .presentation-logo {
+      width: 180px;
+      height: 180px;
+    }
+  
+    .services-grid {
+      grid-template-columns: 1fr;
+      gap: 15px;
+    }
+  
+    .service-card {
+      padding: 18px;
+    }
+  
+    .service-icon {
+      font-size: 30px;
+    }
+  
+    .service-card h3 {
+      font-size: 16px;
+    }
+  
+    .service-card p {
+      font-size: 13px;
+    }
+  
+    .contact-info-grid {
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+  
+    .contact-info-item {
+      padding: 15px;
+    }
+  
+    .contact-info-item i {
+      font-size: 24px;
+    }
+  
+    .contact-info-item p {
+      font-size: 12px;
+    }
+  
+    /* ===== PAGE IPLANS ===== */
+    .solution-block {
+      padding: 20px;
+    }
+  
+    .solution-block h3 {
+      font-size: 18px;
+    }
+  
+    .solution-block p {
+      font-size: 14px;
+    }
+  
+    .solution-features {
+      flex-direction: column;
+      gap: 8px;
+    }
+  
+    .solution-features span {
+      font-size: 13px;
+      padding: 6px 12px;
+    }
+  
+    .ia-grid {
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+  
+    .ia-item {
+      font-size: 12px;
+      padding: 10px;
+    }
+  
+    .formations-grid {
+      grid-template-columns: 1fr;
+      gap: 15px;
+    }
+  
+    .formation-card {
+      padding: 20px;
+    }
+  
+    .formation-card i {
+      font-size: 30px;
+    }
+  
+    /* ===== PAGE PERFECTPAY ===== */
+    .profiles-grid {
+      grid-template-columns: 1fr;
+      gap: 15px;
+    }
+  
+    .profile-card {
+      padding: 18px;
+    }
+  
+    .profile-icon {
+      font-size: 30px;
+    }
+  
+    .profile-card h3 {
+      font-size: 16px;
+    }
+  
+    .profile-card ul li {
+      font-size: 13px;
+    }
+  
+    .solutions-pp-grid {
+      grid-template-columns: 1fr;
+      gap: 15px;
+    }
+  
+    .solution-pp-card {
+      padding: 18px;
+    }
+  
+    .solution-pp-icon {
+      font-size: 30px;
+    }
+  
+    .perfectpay-highlights {
+      flex-direction: column;
+      gap: 10px;
+      align-items: center;
+    }
+  
+    .highlight-item {
+      width: 100%;
+      text-align: center;
+      padding: 12px;
+      font-size: 14px;
+    }
+  
+    /* ===== PAGE CONTACT ===== */
+    .contact-wrapper {
+      grid-template-columns: 1fr;
+      gap: 25px;
+      padding: 30px 0;
+    }
+  
+    .contact-card {
+      padding: 18px;
+    }
+  
+    .contact-card h2 {
+      font-size: 18px;
+    }
+  
+    .form-row {
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+  
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      padding: 10px 14px;
+      font-size: 13px;
+    }
+  
+    .btn-submit {
+      padding: 12px 20px;
+      font-size: 14px;
+    }
+  
+    .map-iframe {
+      height: 220px;
+    }
+  
+    .map-actions {
+      flex-direction: column;
+    }
+  
+    .btn-map {
+      width: 100%;
+      padding: 10px;
+      font-size: 13px;
+      text-align: center;
+    }
+  
+    .social-links {
+      flex-direction: column;
+      align-items: stretch;
+    }
+  
+    .social-link {
+      justify-content: center;
+      padding: 10px 20px;
+      font-size: 13px;
+    }
+  
+    .social-icon {
+      width: 18px;
+      height: 18px;
+    }
+  
+    /* ===== FOOTER ===== */
+    .footer {
+      padding: 30px 15px 15px;
+    }
+  
+    .footer-container {
+      grid-template-columns: 1fr;
+      gap: 25px;
+      text-align: center;
+    }
+  
+    .footer-col h3,
+    .footer-col h4 {
+      font-size: 16px;
+    }
+  
+    .footer-col p,
+    .footer-col a {
+      font-size: 13px;
+    }
+  
+    .footer-social {
+      justify-content: center;
+    }
+  
+    .footer-bottom {
+      font-size: 12px;
+      padding-top: 20px;
+      margin-top: 20px;
+    }
+  
+    /* ===== CONTACT INFO ITEMS ===== */
+    .contact-info-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+  
+    .info-item {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+  
+    .info-icon {
+      font-size: 24px;
+    }
+  }
+  
+  /* ============================================
+     3. TRÈS PETITS ÉCRANS (max-width: 400px)
+     ============================================ */
+  @media (max-width: 400px) {
+    .hero-title {
+      font-size: 22px;
+    }
+  
+    .hero-subtitle {
+      font-size: 14px;
+    }
+  
+    .btn {
+      padding: 10px 20px;
+      font-size: 13px;
+      max-width: 100%;
+    }
+  
+    .hero-pillars {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .pillar-item {
+      width: 100%;
+      max-width: 200px;
+    }
+  
+    .stats-grid {
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+  
+    .stats-grid .stat-number {
+      font-size: 26px;
+    }
+  
+    .stats-grid .stat-label {
+      font-size: 11px;
+    }
+  
+    .page-banner h1 {
+      font-size: 24px;
+    }
+  
+    .banner-logo {
+      width: 80px;
+      height: 80px;
+    }
+  
+    .contact-info-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .ia-grid {
+      grid-template-columns: 1fr;
+    }
+  
+    .map-iframe {
+      height: 180px;
+    }
+  }
