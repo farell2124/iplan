@@ -9,29 +9,29 @@ function Accueil() {
     <div className="page-accueil">
       <Hero />
 
-      {/* ===== SECTION STATISTIQUES ===== */}
-      <section className="section-stats">
-        <div className="container">
-          <div className="stats-grid">
-            <div className="stat-item">
-              <span className="stat-number">2017</span>
-              <span className="stat-label">Fondation</span>
-            </div>
-            <div className="stat-item">
-              <span className="stat-number">8+</span>
-              <span className="stat-label">Ans d'expérience</span>
-            </div>
-            <div className="stat-item">
-              <span className="stat-number">3</span>
-              <span className="stat-label">Pôles d'expertise</span>
-            </div>
-            <div className="stat-item">
-              <span className="stat-number">2</span>
-              <span className="stat-label">Pays</span>
-            </div>
-          </div>
-        </div>
-      </section>
+{/* ===== SECTION STATISTIQUES AVEC NOUVELLE COULEUR ===== */}
+<section className="section-stats">
+  <div className="container">
+    <div className="stats-grid">
+      <div className="stat-item">
+        <span className="stat-number">2017</span>
+        <span className="stat-label">Fondation</span>
+      </div>
+      <div className="stat-item">
+        <span className="stat-number">8+</span>
+        <span className="stat-label">Ans d'expérience</span>
+      </div>
+      <div className="stat-item">
+        <span className="stat-number">3</span>
+        <span className="stat-label">Pôles d'expertise</span>
+      </div>
+      <div className="stat-item">
+        <span className="stat-number">2</span>
+        <span className="stat-label">Pays</span>
+      </div>
+    </div>
+  </div>
+</section> 
 
       {/* ===== SECTION À PROPOS ===== */}
       <section className="section-about">
